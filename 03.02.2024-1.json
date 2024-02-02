@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Bryant",
+    "age": 75,
+    "address": {
+        "street": "Melissa Hills",
+        "city": "Lake Annette",
+        "state": "West Virginia",
+        "zip": "60207"
+    },
+    "contact": {
+        "phone": "406.491.2663",
+        "servicePhone": "800168403"
+    },
+    "birthday": "1950-07-10",
+    "ip": "82.163.183.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Find care federal lead look capital hospital. Drop near reflect relate together worry. President throughout claim take picture.",
+        "bio": "Single near pretty international. Within certainly such child should price.\nPresent morning society in. My improve stage book sort head ever. Quickly moment real push season although church."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
