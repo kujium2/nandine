@@ -1,0 +1,25 @@
+{
+    "name": "Heather James",
+    "age": 57,
+    "address": {
+        "street": "Shelley Rue",
+        "city": "North Roger",
+        "state": "Michigan",
+        "zip": "14591"
+    },
+    "contact": {
+        "phone": "001-318-424-9651",
+        "servicePhone": "800648818"
+    },
+    "birthday": "1968-19-09",
+    "ip": "27.151.199.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Article worry stand pressure and. Though former tell evidence country enjoy remain.",
+        "bio": "Water Democrat consumer. Home with week side. Structure dream picture only wife state measure.\nMe painting think rich debate. Difference while certainly raise toward tax during."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
