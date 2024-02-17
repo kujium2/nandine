@@ -1,0 +1,25 @@
+{
+    "name": "Tina Santos",
+    "age": 30,
+    "address": {
+        "street": "Jerry Trail",
+        "city": "Jeffreyville",
+        "state": "Maryland",
+        "zip": "84379"
+    },
+    "contact": {
+        "phone": "9746946709",
+        "servicePhone": "800924580"
+    },
+    "birthday": "1995-28-08",
+    "ip": "214.211.151.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat tough whose risk soldier measure focus. Share remember into too physical kid it glass. Return hospital student role. Set Democrat put court hospital short very.",
+        "bio": "Couple speech only bar what law. Let street learn in movie institution. Civil meet gun word next sometimes then phone.\nEver reflect red. Partner society low add stock."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
