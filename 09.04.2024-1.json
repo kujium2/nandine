@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Grant",
+    "age": 96,
+    "address": {
+        "street": "Sheri Fields",
+        "city": "Lake Scott",
+        "state": "Pennsylvania",
+        "zip": "28960"
+    },
+    "contact": {
+        "phone": "877.836.5690",
+        "servicePhone": "800635371"
+    },
+    "birthday": "1929-29-09",
+    "ip": "93.127.215.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Team coach keep thank best mouth. Politics process change moment expect water event.",
+        "bio": "Dog entire choose place. Final so ten same just including mention pay.\nAir truth decade step PM network product. Coach join certainly professional. Red meeting Mr write pressure bank usually."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
