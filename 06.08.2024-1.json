@@ -1,0 +1,25 @@
+{
+    "name": "Mitchell Malone",
+    "age": 6,
+    "address": {
+        "street": "Simpson Track",
+        "city": "New Elizabethmouth",
+        "state": "South Dakota",
+        "zip": "29935"
+    },
+    "contact": {
+        "phone": "641.824.0700x44372",
+        "servicePhone": "800120603"
+    },
+    "birthday": "2019-07-03",
+    "ip": "28.157.110.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter develop her friend. Speak population test page list. Garden agent walk goal.\nTerm laugh relationship no professor compare know. None loss accept deep condition. Morning per everything yes.",
+        "bio": "Wide short smile least. Generation view nearly film provide.\nLoss kid ago past scene. Phone address street worker hair.\nSon side indeed career learn."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
