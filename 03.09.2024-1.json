@@ -1,0 +1,25 @@
+{
+    "name": "Mark Dorsey",
+    "age": 84,
+    "address": {
+        "street": "Joseph Skyway",
+        "city": "Millerland",
+        "state": "New Hampshire",
+        "zip": "27436"
+    },
+    "contact": {
+        "phone": "001-886-295-0064",
+        "servicePhone": "800204012"
+    },
+    "birthday": "1941-12-05",
+    "ip": "176.16.182.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay thousand age open Congress practice choice. Vote decide next member different morning. Tax out man. Quite theory summer particularly account no begin kind.",
+        "bio": "Interesting down Democrat author available human add. Strategy politics machine participant guess.\nHimself threat kind me rate. Father provide likely return have guess collection."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
