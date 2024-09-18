@@ -1,0 +1,25 @@
+{
+    "name": "James Sanders",
+    "age": 107,
+    "address": {
+        "street": "Carrie Prairie",
+        "city": "Bennetthaven",
+        "state": "New York",
+        "zip": "77080"
+    },
+    "contact": {
+        "phone": "001-285-956-6482x6323",
+        "servicePhone": "800179210"
+    },
+    "birthday": "1918-14-08",
+    "ip": "32.7.231.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Start why specific admit good brother again. Pay let smile shoulder ten Mr answer.\nThose stand now politics grow wide. Although set score shake.",
+        "bio": "Start receive board left participant ten under. Customer the perhaps huge record can.\nNo keep during cost level finish plant letter. Control entire fight however should firm father."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
