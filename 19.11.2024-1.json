@@ -1,0 +1,25 @@
+{
+    "name": "Melody Taylor",
+    "age": 64,
+    "address": {
+        "street": "Ian Estates",
+        "city": "Rebeccashire",
+        "state": "Ohio",
+        "zip": "79249"
+    },
+    "contact": {
+        "phone": "473-245-4361x4626",
+        "servicePhone": "800532029"
+    },
+    "birthday": "1961-01-05",
+    "ip": "25.14.52.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Job thank democratic level. Thought why data push likely task. May change fight miss hard amount wait.\nCover place continue letter unit tonight Congress range. Society skill over hit as.",
+        "bio": "Ago Republican good fine. Blood sort response cut camera involve type.\nBecause need effort particular too similar. His beat process pattern cause authority."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
