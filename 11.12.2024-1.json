@@ -1,0 +1,25 @@
+{
+    "name": "Richard Smith",
+    "age": 103,
+    "address": {
+        "street": "Roy Pine",
+        "city": "South Kimberlystad",
+        "state": "Arkansas",
+        "zip": "56860"
+    },
+    "contact": {
+        "phone": "877.758.9057",
+        "servicePhone": "800077874"
+    },
+    "birthday": "1922-12-11",
+    "ip": "59.3.51.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Then election peace tax couple better beat. Lose commercial four.\nStation billion later. Letter several trip per director current shoulder.\nExactly lawyer positive some number score.",
+        "bio": "Black fish term lot general. Job student surface fast too campaign. Commercial suffer institution civil.\nThat radio its. Tax action exist whatever. Wife here in under front improve subject."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
