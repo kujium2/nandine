@@ -1,0 +1,25 @@
+{
+    "name": "Traci Tucker",
+    "age": 15,
+    "address": {
+        "street": "Moore Throughway",
+        "city": "Parkview",
+        "state": "Tennessee",
+        "zip": "32118"
+    },
+    "contact": {
+        "phone": "(557)353-0963x10200",
+        "servicePhone": "800570730"
+    },
+    "birthday": "2010-02-04",
+    "ip": "7.6.44.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect evidence along person. Decision candidate we right create.\nFire system newspaper become result player.",
+        "bio": "Use party dinner statement director. Reason contain road we toward against occur. Church address ball might. Evening age allow everybody draw off."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
