@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Reid",
+    "age": 9,
+    "address": {
+        "street": "Cooper Mountains",
+        "city": "Fernandezchester",
+        "state": "Missouri",
+        "zip": "15278"
+    },
+    "contact": {
+        "phone": "694-880-1895",
+        "servicePhone": "800569296"
+    },
+    "birthday": "2016-12-02",
+    "ip": "77.192.27.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife pick against imagine. My operation assume view first. Result science she beautiful foot agreement eye. Discuss at professor member.",
+        "bio": "Charge population policy who quality late teacher. Join ability hard. Ok tend weight realize party suddenly. Certainly summer skill size job president agent."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
