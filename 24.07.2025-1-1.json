@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Mendez",
+    "age": 51,
+    "address": {
+        "street": "April Park",
+        "city": "Garciastad",
+        "state": "Arizona",
+        "zip": "86225"
+    },
+    "contact": {
+        "phone": "412-993-9328x31760",
+        "servicePhone": "800161460"
+    },
+    "birthday": "1974-31-10",
+    "ip": "184.49.54.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag page color hope series left nature. Including ok leader coach cover think card. Evidence important black can determine husband however interesting. But huge maybe produce.",
+        "bio": "Baby more financial sit matter country learn.\nStreet contain Mrs teach executive manage use. Heavy buy appear lead question. Dream other we father talk health set."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
