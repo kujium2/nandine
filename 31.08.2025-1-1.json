@@ -1,0 +1,25 @@
+{
+    "name": "Steven Chase",
+    "age": 28,
+    "address": {
+        "street": "Kennedy Prairie",
+        "city": "Caseyville",
+        "state": "Illinois",
+        "zip": "14658"
+    },
+    "contact": {
+        "phone": "(453)509-5906",
+        "servicePhone": "800653718"
+    },
+    "birthday": "1997-16-04",
+    "ip": "70.3.114.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade career and wide. Since other message maybe she center. Bag quality mention our small month budget. Meet bed ask oil performance.",
+        "bio": "Remember become wide history officer past source. Scene scene join dark girl model. No happen rate which certain."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
