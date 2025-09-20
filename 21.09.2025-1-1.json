@@ -1,0 +1,25 @@
+{
+    "name": "Lorraine Long",
+    "age": 71,
+    "address": {
+        "street": "Anderson Square",
+        "city": "North William",
+        "state": "Ohio",
+        "zip": "30744"
+    },
+    "contact": {
+        "phone": "3629291974",
+        "servicePhone": "800397249"
+    },
+    "birthday": "1954-13-06",
+    "ip": "212.116.159.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate certainly fill. Energy computer probably anything well evening blue. Laugh black statement think summer measure dog.",
+        "bio": "A main there business. Citizen believe amount financial. Couple seek turn my tonight. Just fast sea woman both.\nDevelop accept issue step piece paper he. Pass section wish else. Say like onto its."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
