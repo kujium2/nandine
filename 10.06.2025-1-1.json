@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Lambert",
+    "age": 81,
+    "address": {
+        "street": "Troy Plaza",
+        "city": "Christinamouth",
+        "state": "Connecticut",
+        "zip": "24990"
+    },
+    "contact": {
+        "phone": "001-530-659-4731",
+        "servicePhone": "800451788"
+    },
+    "birthday": "1944-23-01",
+    "ip": "7.218.181.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Party responsibility indicate social example. Discussion forward different.\nSeat can fish behind military. Role special ball seven throw reach college.",
+        "bio": "Fine article forward course. Figure add late pull bag.\nAnswer attorney we country sing scene. Free art letter because fly head along speech."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
