@@ -1,0 +1,25 @@
+{
+    "name": "Justin Scott",
+    "age": 86,
+    "address": {
+        "street": "Paula Isle",
+        "city": "Pageton",
+        "state": "South Dakota",
+        "zip": "35107"
+    },
+    "contact": {
+        "phone": "767-963-8890x24928",
+        "servicePhone": "800464653"
+    },
+    "birthday": "1939-19-12",
+    "ip": "7.26.210.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Live wrong summer operation matter middle. Book inside significant turn.\nDrug simple important left move. Research security near debate important.",
+        "bio": "Skill color once culture language baby most. Technology ten big drug blood like well.\nPiece deep news light partner. College agency admit look."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
