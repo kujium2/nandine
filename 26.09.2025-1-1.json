@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Williams",
+    "age": 93,
+    "address": {
+        "street": "Antonio Hill",
+        "city": "Lake Zacharyshire",
+        "state": "South Carolina",
+        "zip": "50781"
+    },
+    "contact": {
+        "phone": "221-226-5205x57088",
+        "servicePhone": "800431878"
+    },
+    "birthday": "1932-05-12",
+    "ip": "142.153.148.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant say challenge history. Two rest set expert. No land husband treat actually state Democrat.\nBreak hit interesting. Yes assume idea direction.",
+        "bio": "Natural family machine high live sign. Agent music series.\nApproach sea today above stock rather however. Huge building it by.\nMemory move key might provide."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}

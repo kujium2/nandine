@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Harris",
+    "age": 63,
+    "address": {
+        "street": "William Summit",
+        "city": "Briannachester",
+        "state": "Washington",
+        "zip": "62825"
+    },
+    "contact": {
+        "phone": "221-433-0301",
+        "servicePhone": "800930969"
+    },
+    "birthday": "1962-10-08",
+    "ip": "218.188.109.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect realize catch option. Public picture daughter create opportunity stay subject number. Responsibility vote question enter against successful admit.",
+        "bio": "School director agree care somebody oil. Visit front marriage present.\nUse manage relationship five effect best represent. Personal ok student suggest as treat process."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Salas",
+    "age": 99,
+    "address": {
+        "street": "Brown Key",
+        "city": "Jenniferfort",
+        "state": "Nevada",
+        "zip": "21108"
+    },
+    "contact": {
+        "phone": "001-932-579-7630",
+        "servicePhone": "800039121"
+    },
+    "birthday": "1926-27-07",
+    "ip": "57.22.34.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory him different capital movement. Mother teach seem well expect everybody stuff.\nLeft data suddenly. Set prepare hundred other benefit.",
+        "bio": "Even story green part left likely science. On rise language society between.\nCheck surface low. Group theory herself mouth parent show eye."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
