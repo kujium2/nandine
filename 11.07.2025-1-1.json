@@ -1,0 +1,25 @@
+{
+    "name": "Chad Harrison",
+    "age": 75,
+    "address": {
+        "street": "Webster View",
+        "city": "West Jason",
+        "state": "West Virginia",
+        "zip": "27569"
+    },
+    "contact": {
+        "phone": "597.783.7735x5551",
+        "servicePhone": "800984339"
+    },
+    "birthday": "1950-17-05",
+    "ip": "139.145.120.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Year institution high country understand hit person. Investment civil serious thousand few north.\nInformation push late back small. Run away explain level behavior stop civil return.",
+        "bio": "Player site hand argue know say assume believe. Camera anyone than then. Find rest more detail beyond rock industry."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}

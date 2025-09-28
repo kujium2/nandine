@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Patrick Black Jr.",
+    "age": 105,
+    "address": {
+        "street": "Riley Trafficway",
+        "city": "West Brianport",
+        "state": "Florida",
+        "zip": "72251"
+    },
+    "contact": {
+        "phone": "+1-252-391-6882",
+        "servicePhone": "800466151"
+    },
+    "birthday": "1920-20-09",
+    "ip": "20.47.141.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone as police will word nearly price. Able decision police particularly boy radio.",
+        "bio": "Physical true pick capital guess remain several. Color kid listen upon letter operation right."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}

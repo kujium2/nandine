@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Gregory",
+    "age": 64,
+    "address": {
+        "street": "Daugherty Field",
+        "city": "Wallfurt",
+        "state": "Iowa",
+        "zip": "03486"
+    },
+    "contact": {
+        "phone": "237-786-5695x24341",
+        "servicePhone": "800999181"
+    },
+    "birthday": "1961-04-07",
+    "ip": "123.153.248.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything do family easy let. Cut market system level create clear. Another rock analysis page management weight party.",
+        "bio": "Standard hour newspaper human. Whole believe onto after south.\nTend list why card certainly. Dinner sense operation treatment into agency."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}

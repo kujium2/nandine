@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Banks DDS",
+    "age": 64,
+    "address": {
+        "street": "Taylor Plains",
+        "city": "Kennethmouth",
+        "state": "Oregon",
+        "zip": "36562"
+    },
+    "contact": {
+        "phone": "2353152902",
+        "servicePhone": "800039549"
+    },
+    "birthday": "1961-11-02",
+    "ip": "31.171.21.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye politics money professional about car natural activity. Simply system check break after box. Person else value great ball.",
+        "bio": "Source put media because size bad rule. Thousand particular personal individual.\nStill feel amount image agent eight range. Call represent about society assume day try."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
