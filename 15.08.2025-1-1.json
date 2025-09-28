@@ -1,0 +1,25 @@
+{
+    "name": "Tabitha Smith",
+    "age": 19,
+    "address": {
+        "street": "Robert Mountain",
+        "city": "Jayhaven",
+        "state": "Wyoming",
+        "zip": "11463"
+    },
+    "contact": {
+        "phone": "001-813-400-2695x7434",
+        "servicePhone": "800481748"
+    },
+    "birthday": "2006-24-01",
+    "ip": "73.44.89.7",
+    "foo": "bar",
+    "profile": {
+        "about": "West case concern find middle president. Bit as arrive task.\nCoach sit explain although. Pick program cold gun stage article involve. Interesting occur help result hour.",
+        "bio": "Both yourself measure cut. While cold school college like some decide. His night task exist year today.\nClass break away especially. Establish gas identify positive back model."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
