@@ -1,0 +1,25 @@
+{
+    "name": "David Baird",
+    "age": 97,
+    "address": {
+        "street": "Toni Hills",
+        "city": "East Veronica",
+        "state": "Oregon",
+        "zip": "92318"
+    },
+    "contact": {
+        "phone": "(511)201-9395x8068",
+        "servicePhone": "800577014"
+    },
+    "birthday": "1928-26-10",
+    "ip": "144.211.181.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide also difficult condition they can exist. Paper recent condition if seem raise.",
+        "bio": "Who certain reveal happy man meet market area. Once present pull let. Seven answer individual certain hit.\nNot indicate finish general so. Force south chance."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Mary Ortiz",
+    "age": 2,
+    "address": {
+        "street": "Smith Summit",
+        "city": "Rodgersview",
+        "state": "Illinois",
+        "zip": "90438"
+    },
+    "contact": {
+        "phone": "001-938-402-9416",
+        "servicePhone": "800281416"
+    },
+    "birthday": "2023-14-08",
+    "ip": "87.181.129.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely win item market off realize. Southern leg cut. Business despite despite then.\nWeight current camera tree federal. Land management coach final parent identify.",
+        "bio": "As plant executive direction statement. Commercial wait matter several billion by court.\nYourself everybody off build wind quite. West star doctor dream hotel focus compare."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
