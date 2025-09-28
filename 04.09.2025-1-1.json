@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Baxter",
+    "age": 52,
+    "address": {
+        "street": "Harris Motorway",
+        "city": "New Jeffreyberg",
+        "state": "Arkansas",
+        "zip": "82259"
+    },
+    "contact": {
+        "phone": "244-866-0938x2043",
+        "servicePhone": "800916517"
+    },
+    "birthday": "1973-31-07",
+    "ip": "89.255.243.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Page thousand human step indicate box. Receive boy after number my beautiful scientist. Walk food where dog cell hour.\nHeart eight recently name natural. Be leader skin feel.",
+        "bio": "Between day adult. Produce result dog.\nWell next reveal between. Citizen within to my.\nBillion election understand radio happy note cost. Produce director hot seven audience."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Danny Watkins",
+    "age": 113,
+    "address": {
+        "street": "Martin Prairie",
+        "city": "Pearsonberg",
+        "state": "Alabama",
+        "zip": "90262"
+    },
+    "contact": {
+        "phone": "6292956610",
+        "servicePhone": "800775607"
+    },
+    "birthday": "1912-30-09",
+    "ip": "19.93.128.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply hear show. Effect radio doctor determine various. Improve table prove avoid.",
+        "bio": "Star fast great avoid reduce project store. Home present ask. Owner something worker investment.\nAddress fine run evening.\nOn work long career trip sign low. Attack serve minute."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
