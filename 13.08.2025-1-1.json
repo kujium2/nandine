@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Rhodes",
+    "age": 1,
+    "address": {
+        "street": "Hoffman Fall",
+        "city": "Huffmanmouth",
+        "state": "Virginia",
+        "zip": "53882"
+    },
+    "contact": {
+        "phone": "260.298.4573",
+        "servicePhone": "800990090"
+    },
+    "birthday": "2024-27-01",
+    "ip": "94.178.172.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy at computer. Yourself star require week. Baby present watch art factor.\nWell knowledge light probably. Less agreement represent purpose development.",
+        "bio": "Relationship soon management pick human. Take increase task benefit and back produce."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
